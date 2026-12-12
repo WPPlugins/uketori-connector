@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "uketori/form",
+  "version": "1.0.2",
+  "title": "Uketoriフォーム",
+  "category": "widgets",
+  "icon": "feedback",
+  "description": "このサイトに接続済みのUketoriフォームを埋め込みます。",
+  "textdomain": "uketori-connector",
+  "attributes": {
+    "id": { "type": "string", "default": "" }
+  },
+  "supports": { "html": false },
+  "editorScript": "uketori-form-editor"
+}
